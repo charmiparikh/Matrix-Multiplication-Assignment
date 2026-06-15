@@ -6,7 +6,7 @@ Description:
     This program performs matrix multiplication by taking
     matrix dimensions and matrix elements as user input.
 
-Author: Your Name
+
 Language: Python 3.x
 ---------------------------------------------------------
 """
